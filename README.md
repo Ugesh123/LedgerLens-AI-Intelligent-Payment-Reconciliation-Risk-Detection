@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
  LedgerLens AI — Intelligent Payment Reconciliation & Risk Detection
 
 > AI-assisted payment reconciliation platform for matching merchant orders, payment gateway transactions, and bank settlements while detecting mismatches, anomalies, and unresolved payment issues.
@@ -641,5 +641,3 @@ It should not be treated as a production financial reconciliation system without
 • Large-scale performance
 
 
-
->>>>>>> 719d72d (Rebrand project as LedgerLens AI)
